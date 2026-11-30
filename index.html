@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Let's Get Electric! · Circuits & Arduino · Grade 6 Digital Design</title>
+<title>Let's Get Electric! · Circuits & Arduino · Digital Design</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -397,7 +397,7 @@ table.cmp tr:last-child td{border-bottom:0}
 <section class="slide" data-title="Let's Get Electric!">
  <div class="wrap hero">
   <div>
-   <span class="tag">Grade 6 · Digital Design · Bridge Unit</span>
+   <span class="tag">Digital Design · Circuits &amp; Arduino</span>
    <h1>Let's Get <span style="color:var(--volt)">Electric!</span><br>Circuits &amp; <span style="color:var(--ard)">Arduino</span></h1>
    <p class="sub">From “What is electricity?” to making real lights blink with code.</p>
    <div class="card" style="margin-top:18px;max-width:520px">
@@ -427,11 +427,11 @@ table.cmp tr:last-child td{border-bottom:0}
 </section>
 
 <!-- ============ 2. ROADMAP ============ -->
-<section class="slide" data-title="Our 4-week journey">
+<section class="slide" data-title="Our learning journey">
  <div class="wrap">
   <span class="tag">The plan</span>
-  <h2>Our 4-week journey</h2>
-  <p class="lead">Each week builds on the last. By the end you will design and code your own light-up circuit in Tinkercad.</p>
+  <h2>Our learning journey</h2>
+  <p class="lead">Each stage builds on the last. By the end you will design and code your own light-up circuit in Tinkercad.</p>
   <div class="grid-auto" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:30px">
    <div class="card week"><div class="num" style="background:var(--amp)">1</div><h3>⚡ Electricity</h3><ul><li>What is electricity?</li><li>Voltage, current, resistance</li><li>Closed &amp; open circuits</li><li>Series vs parallel</li></ul></div>
    <div class="card week"><div class="num" style="background:#8B5CF6">2</div><h3>🧩 Components</h3><ul><li>LED, resistor, button, knob</li><li>Circuit symbols</li><li>How a breadboard works</li><li>Build in Tinkercad</li></ul></div>
@@ -1384,14 +1384,14 @@ const CONFIG = {
   // Must match SHARED_KEY in google-apps-script.js
   SHARED_KEY: 'g6-arduino-2026',
   // Classes students can pick before a quiz
-  CLASSES: ['6A', '6B', '6C', '6D', '6E'],
+  CLASSES: ['6A', '6B', '6C', '7A', '7B', '7C', '8A', '8B', '8C', '9A', '9B', '9C', '10A', '10B', '10C'],
   // Optional: link back to your GitHub course home page, e.g. 'index.html'
   SITE_HOME_URL: '',
   // Tinkercad class (Classes ▸ your class ▸ copy the code shown next to "Share class link")
   TINKERCAD_CODE: 'PPY-JGK-P8B',
   TINKERCAD_CLASS: 'Arduino-Circuit',
   // Heading printed at the top of every student's PDF report
-  REPORT_HEADING: 'Grade 6 Digital Design - Circuits & Arduino'
+  REPORT_HEADING: 'Digital Design - Circuits & Arduino'
 };
 /* ======================================================================== */
 </script>
@@ -2297,7 +2297,7 @@ const KQuiz = (() => {
       // header
       doc.setFillColor(...PURPLE); doc.rect(0, 0, W, 34, 'F');
       doc.setTextColor(255); doc.setFont('helvetica', 'bold'); doc.setFontSize(10);
-      doc.text(T(CONFIG.REPORT_HEADING || 'Grade 6 Digital Design - Circuits & Arduino'), M, 10);
+      doc.text(T(CONFIG.REPORT_HEADING || 'Digital Design - Circuits & Arduino'), M, 10);
       doc.setFontSize(20); doc.text(T(quiz.title) + ' - Quiz Report', M, 21);
       doc.setFont('helvetica', 'normal'); doc.setFontSize(10); doc.text('Report ID: ' + R.id + '    |    ' + dateStr, M, 29);
       y = 44;
