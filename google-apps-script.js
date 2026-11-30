@@ -1,13 +1,13 @@
 /**
  * =====================================================================
- *  Grade 6 Circuits & Arduino — Quiz score saver (Google Apps Script)
+ *  Circuits & Arduino — Quiz score saver (Google Apps Script)
  * =====================================================================
  *  This script receives quiz scores from the webpage and saves them in a
  *  Google Sheet. It also sends back a leaderboard for the quiz screen.
  *
  *  SETUP (about 5 minutes, one time only)
  *  ---------------------------------------------------------------------
- *  1. Create a new Google Sheet (e.g. "G6 Arduino Quiz Scores").
+ *  1. Create a new Google Sheet (e.g. "Arduino Quiz Scores").
  *  2. In the sheet: Extensions ▸ Apps Script.
  *  3. Delete everything in Code.gs and paste ALL of this file in. Save (💾).
  *  4. In the toolbar choose the function "setup" and press ▶ Run.
